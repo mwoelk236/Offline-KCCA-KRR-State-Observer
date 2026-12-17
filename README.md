@@ -25,12 +25,13 @@ Both vectors carry the information of the state $x_k$ for an observable system, 
 
 With the centered Gram matrices $K_\pm \in \mathbb{R}^{N\times N}$ of a Gaussian kernel $\kappa(z,z') = \exp\left(-\lVert z-z'\rVert^2 / 2\sigma^2\right)$, the coefficient matrices $W_\pm \in \mathbb{R}^{N\times M}$ solve the generalized eigenvalue problem
 
-$$
+```math
 \begin{bmatrix} 0 & K_+ \\ K_- & 0 \end{bmatrix}
-\begin{bmatrix} W_- \\ W_+ \end{bmatrix} =
+\begin{bmatrix} W_- \\ W_+ \end{bmatrix}
+=
 \begin{bmatrix} \nu K_- + I_N & 0 \\ 0 & \nu K_+ + I_N \end{bmatrix}
 \begin{bmatrix} W_- \\ W_+ \end{bmatrix} \Gamma^{-1},
-$$
+```
 
 for the $M$ largest generalized eigenvalues, with the normalization $\tfrac{1}{N} W_\pm^\top K_\pm^2 W_\pm = I_M$. Eliminating $W_+$ gives an equivalent symmetric eigenvalue problem,
 
