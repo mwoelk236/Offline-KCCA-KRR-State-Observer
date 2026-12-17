@@ -27,8 +27,7 @@ With the centered Gram matrices $K_\pm \in \mathbb{R}^{N\times N}$ of a Gaussian
 
 $$
 \begin{bmatrix} 0 & K_+ \\ K_- & 0 \end{bmatrix}
-\begin{bmatrix} W_- \\ W_+ \end{bmatrix}
-=
+\begin{bmatrix} W_- \\ W_+ \end{bmatrix} =
 \begin{bmatrix} \nu K_- + I_N & 0 \\ 0 & \nu K_+ + I_N \end{bmatrix}
 \begin{bmatrix} W_- \\ W_+ \end{bmatrix} \Gamma^{-1},
 $$
